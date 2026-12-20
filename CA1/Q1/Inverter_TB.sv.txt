@@ -1,0 +1,15 @@
+module Inverter_TB();
+  
+  logic a;
+  wire ai;
+  
+  Inverter G1(a,ai);
+  
+  initial begin
+    #20 a=1;
+    #20 a=0;
+    #20 a=1;
+    #20 $stop;
+  end
+  
+endmodule

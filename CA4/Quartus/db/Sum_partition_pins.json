@@ -1,0 +1,97 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "final_sum[0]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[1]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[2]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[3]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[4]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[5]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[6]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[7]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[8]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[9]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[10]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[11]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[12]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[13]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[14]",
+					"strict" : false
+				},
+				{
+					"name" : "final_sum[15]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "start",
+					"strict" : false
+				},
+				{
+					"name" : "in[3]",
+					"strict" : false
+				},
+				{
+					"name" : "in[2]",
+					"strict" : false
+				},
+				{
+					"name" : "in[1]",
+					"strict" : false
+				},
+				{
+					"name" : "in[0]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,15 @@
+D:/UT.EC/Term-3/DLD/CA/CA4/Post_Synthesis/Sum.vo {1 {vlog -work work -stats=none D:/UT.EC/Term-3/DLD/CA/CA4/Post_Synthesis/Sum.vo
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Sum
+
+Top level modules:
+	Sum
+
+} {} {}} D:/UT.EC/Term-3/DLD/CA/CA4/Post_Synthesis/Sum_TB.sv {1 {vlog -work work -sv -stats=none D:/UT.EC/Term-3/DLD/CA/CA4/Post_Synthesis/Sum_TB.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Sum_tb
+
+Top level modules:
+	Sum_tb
+
+} {} {}}

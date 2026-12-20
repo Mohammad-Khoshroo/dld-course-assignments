@@ -1,0 +1,15 @@
+module Inverter(input A, output Ai);
+  
+  supply1 vdd;
+  supply0 gnd;
+  
+  nmos#(3,5,7) N1(Ai,gnd,A);
+  pmos#(4,7,9) P1(Ai,vdd,A);
+  
+endmodule
+
+module Inverter2(input A, output Ai);
+
+  assign#(7,9) Ai = ~A;
+
+endmodule

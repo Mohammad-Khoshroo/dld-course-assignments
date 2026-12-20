@@ -1,0 +1,17 @@
+module NAND_TB();
+  
+  logic a,b;
+  wire w;
+  
+  My_NAND G1(a,b,w);
+  
+  initial begin
+    #30 a=1; b=1;
+    #30 b=0;
+    #30 b=1;
+    #30 a=0;
+    #30 a=1;
+    #30 $stop;
+  end
+  
+endmodule
